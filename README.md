@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Python · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Aspiring Frontend Developer · HTML ·CSS · JavaScript ·Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>2 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>7 contributions · 3 active days</p></td>
 </tr>
